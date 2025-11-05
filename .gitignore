@@ -1,0 +1,6 @@
+/.vscode
+/.vs
+/ble_stack
+/ble_stack_cpp
+/x64
+ble_stack_cpp.vcxproj.user

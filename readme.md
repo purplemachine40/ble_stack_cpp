@@ -1,0 +1,2 @@
+# Example of How to Program a Modular Code Stack in C++
+This code provides an example BLE stack that is modular and shareable between projects. Read more about it here: https://tscott.cc/blg_ble_cpp.html
